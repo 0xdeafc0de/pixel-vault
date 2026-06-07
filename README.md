@@ -31,7 +31,7 @@ pip install pillow
 Clone this repository or download the execution script:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/0xdeafc0de/pixel-vault
 cd pixel-vault
 ```
 
